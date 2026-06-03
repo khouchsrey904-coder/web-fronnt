@@ -1,0 +1,109 @@
+.nav{
+    width: 100%;
+    height: 70px;
+    background-color: rgb(12, 34, 238);
+    font-size: 35px;
+    border: 5px;
+    color: aliceblue;
+    text-align: center;
+    position: relative;
+   
+    
+
+}
+.span{
+    color: red;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding-left: 20px;
+}
+.text{
+   text-align: right;
+    color: rgb(252, 23, 23);
+    padding-left: 1200px;
+}
+
+.conteiner{
+    display: grid;
+    padding: 20px;
+    gap: 20px;
+    grid-auto-rows: 700px;
+
+}
+@media screen and (max-width:552px) {
+    .conteiner{
+        grid-template-columns: repeat(1,1fr);
+    }
+    
+}
+@media screen and (Min-width:552px) and (max-width:992px) {
+    .conteiner{
+        grid-template-columns: repeat(2,1fr);
+    }
+    
+}
+@media screen and (min-width:992px) {
+    .conteiner{
+        grid-template-columns:repeat(5,1fr);
+    }
+    
+}
+.card{
+    background-color: rgba(23, 23, 24, 0.966);
+    border-radius: 20px;
+}
+.box-img{
+    width: 100%;
+    height:60%;
+    overflow: hidden;
+    border-radius: 20px;
+    
+   
+    
+}
+.box-img>img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+.name{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: aliceblue;
+    padding: 15px;
+    font-size: 25px;
+    padding-top: 10px;
+}
+.pri{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(240, 233, 233);
+    padding: 15px;
+    font-size: 30px;
+}
+.bt{
+    width: 100px;
+    height: 50px;background-color: rgb(5, 182, 64);
+    color: aliceblue;
+    border-radius: 20px;
+    margin-top: 20pxpx;
+    margin-left: 150px;
+    
+    
+
+}
+.titel>p{
+    padding: 10px;
+    color: aliceblue;
+    font-size: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.ecard{
+    width: 100%;
+    height: 70px;
+    background-color: yellow;
+    margin-top: 20px;
+}
+.edit{
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border: 3px;
+    padding: 400px;
+}
